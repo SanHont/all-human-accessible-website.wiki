@@ -6,4 +6,4 @@ Ook heb ik wat handmatige testen gedaan, zoals met het toetsenbord door de websi
 Ook heb ik een screenreader gebruikt, hier uit bleek dat ik sommige dingen niet helemaal goed had gedaan.
 Zoals bijvoorbeeld het benoemen van een afbeelding, dit heb ik toen geprobeerd te verbeteren en het leek mij nu wel een stuk duidelijker.
 
-Ik heb ook in de read-me kort samengevat verteld over de website en hoe ik er aan heb gewerkt.
+Ik heb ook in de read-me kort samengevat verteld over hoe ik deze tests heb gedaan.
