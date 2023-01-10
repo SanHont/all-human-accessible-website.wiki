@@ -6,4 +6,7 @@ Ook heb ik wat handmatige testen gedaan, zoals met het toetsenbord door de websi
 Ook heb ik een screenreader gebruikt, hier uit bleek dat ik sommige dingen niet helemaal goed had gedaan.
 Zoals bijvoorbeeld het benoemen van een afbeelding, dit heb ik toen geprobeerd te verbeteren en het leek mij nu wel een stuk duidelijker.
 
+Een voorbeeld was dat ik bijvoorbeeld eerst als alt tekst "<img src= alt="Mensen met computer." class="left">"
+En het toen ging verbeteren naar : "<img src= alt="Ilustratie waar twee mensen die het web gebruiken zichtbaar zijn." class="left">"
+
 Ik heb ook in de read-me kort samengevat verteld over hoe ik deze tests heb gedaan.
